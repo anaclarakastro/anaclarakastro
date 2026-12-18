@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner-ana-clara.svg" alt="Portfólio de Ana Clara" width="100%">
+  <img src="./banner-github.svg" alt="Portfólio de Ana Clara" width="100%">
 </div>
 
 <div align="center">
