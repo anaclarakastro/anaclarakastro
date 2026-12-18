@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./banner-ana-clara.svg" alt="Portfólio de Ana Clara" width="100%">
+</div>
+
+<div align="center">
 
 # 💜 Ana Clara de Castro Oliveira
 
